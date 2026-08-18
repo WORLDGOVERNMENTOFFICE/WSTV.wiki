@@ -6,7 +6,7 @@ Welcome to the WSTV wiki!
 <br>****World Television (China) Co.,Limited
 <br>世界卫视（中国）股份有限公司****
 <br>[cn.wstv.ltd](https://cn.wstv.ltd)
-<br>Contact:
+<br>
 <br>ceo@wstv.ltd
 <br>T:+1 646 810 8689
 <br>F:+1 646 810 8755
